@@ -1,4 +1,4 @@
-USE db_valle.diego;
+USE `db_valle.diego`;
 CREATE TABLE PONTE (
     id_ponte INT NOT NULL AUTO_INCREMENT,
     nome VARCHAR(100) NOT NULL,
